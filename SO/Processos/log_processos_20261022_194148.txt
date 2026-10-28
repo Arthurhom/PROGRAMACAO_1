@@ -1,0 +1,12 @@
+755   19:41:48.241276 execve("./processos_portaveis", ["./processos_portaveis"], 0x7ffd70014010 /* 27 vars */) = 0
+755   19:41:48.269765 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7757bb19ea10) = 756
+755   19:41:48.271170 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7757bb19ea10) = 757
+757   19:41:58.272998 exit_group(0 <unfinished ...>
+756   19:41:58.273945 exit_group(0 <unfinished ...>
+757   19:41:58.275682 <... exit_group resumed>) = ?
+756   19:41:58.276504 <... exit_group resumed>) = ?
+757   19:41:58.277438 +++ exited with 0 +++
+756   19:41:58.278071 +++ exited with 0 +++
+755   19:41:58.278601 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=757, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+755   19:41:58.279670 exit_group(0)     = ?
+755   19:41:58.280711 +++ exited with 0 +++
