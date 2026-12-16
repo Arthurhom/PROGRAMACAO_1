@@ -1,0 +1,72 @@
+% Compile com pdfLaTeX (funciona no Overleaf)
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\input{glyphtounicode}
+\pdfgentounicode=1 % texto copiável e legível por ATS
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=1.6cm]{geometry}
+\usepackage{titlesec,enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[none]{hyphenat} % evita palavras-chave quebradas
+\hypersetup{pdftitle={Currículo - Arthur Henrique Oliveira Melo},pdfauthor={Arthur Henrique Oliveira Melo}}
+
+\newcommand{\linkgithub}{https://github.com/Arthurhom}
+\newcommand{\linklinkedin}{https://www.linkedin.com/in/arthur-henrique-8a4864201/}
+
+\titleformat{\section}{\large\bfseries}{}{0pt}{\MakeUppercase}[\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+\setlist[itemize]{leftmargin=1.2em,nosep,topsep=2pt,itemsep=2pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\newcommand{\competencia}[2]{\textbf{#1:} #2\par}
+
+\pagestyle{empty}
+\begin{document}
+\raggedright
+
+\begin{center}
+  {\LARGE\bfseries Arthur Henrique Oliveira Melo}\par\medskip
+  {\large Estagiário de TI | Estudante de Ciência da Computação}\par\smallskip
+  Belo Horizonte, MG | \href{tel:+5531984862001}{(31) 98486-2001} | \href{mailto:arthurhom335@gmail.com}{arthurhom335@gmail.com}\par
+  \href{\linkgithub}{github.com/Arthurhom} | \href{\linklinkedin}{linkedin.com/in/arthur-henrique-8a4864201}
+\end{center}
+
+\section{Resumo Profissional}
+Estudante de Bacharelado em Ciência da Computação (terceiro semestre concluído) em busca de estágio em TI. Técnico em Automação Industrial, com experiência em times Scrum, manutenção de base de dados, sistemas SCADA e Smart Grids. Desenvolve projetos pessoais com scripts Shell (Linux) e Batch (Windows), consumo de APIs com JavaScript, sistemas web CRUD com MySQL e \textit{machine learning} em Python (Scikit-learn, Pandas, NumPy e Matplotlib).
+
+\section{Competências Técnicas}
+\competencia{Linguagens e web}{Python, Java, JavaScript, C, PHP (PDO), HTML5, CSS3, APIs, CRUD.}
+\competencia{Dados e machine learning}{MySQL, Pandas, NumPy, Matplotlib, Scikit-learn, visualização de dados, manutenção e consulta de dados em Linux.}
+\competencia{Sistemas operacionais}{Linux, Shell Script (.sh), Batch do Windows (.bat), conceitos de sistemas operacionais.}
+\competencia{Redes e protocolos}{TCP, IPv4, NAT, HTTP, DNP3, IEC 101.}
+\competencia{Excel}{SE, PROCV, PROCX, SOMASE, CONT.SE, ÍNDICE/CORRESP, CONCATENAR, tabelas dinâmicas, gráficos, formatação condicional, validação de dados, filtros avançados.}
+\competencia{Automação e sistemas elétricos}{SCADA, Smart Grid, XOMNI SG, ADMS Schneider, Arduino, eletrônica analógica e digital, controle de processos, redes industriais, interpretação de diagramas operacionais elétricos, comissionamento remoto de equipamentos.}
+\competencia{Metodologia}{Scrum (conhecimento).}
+
+\section{Experiência Profissional}
+\textbf{Concert Technologies S.A.} \hfill Fev 2023 -- Jul 2024
+\begin{itemize}
+  \item Manutenção da base de dados do sistema XOMNI SG (COD/CEMIG), com atuação em mapeamento DNP3, sinóticos e dados de equipamentos de média tensão.
+  \item Participação na migração do sistema ADMS Schneider, incluindo modelagem de telas e sinóticos de subestações da CEMIG a partir de diagramas operacionais elétricos.
+  \item Comissionamento remoto de equipamentos via ASE 2000, utilizando os protocolos DNP3 e IEC 101.
+\end{itemize}
+
+\section{Formação Acadêmica}
+\textbf{Bacharelado em Ciência da Computação} \hfill Em andamento\\
+Newton Paiva | Terceiro semestre concluído\par\smallskip
+\textbf{Técnico em Automação Industrial} \hfill Concluído\\
+Colégio Técnico da Universidade Federal de Minas Gerais (UFMG)
+
+\section{Cursos Complementares}
+2021: Inteligência Artificial e Machine Learning -- Udemy (23,5 horas)\par
+2021: Python -- SoloLearn\par
+2020: Java Básico -- Fundação Bradesco (24 horas)\par
+2020: Tecnologia da Informação e Comunicação -- SENAI (14 horas)
+
+\section{Idiomas}
+Inglês: Leitura avançada \textbar{} Escrita intermediária \textbar{} Conversação básica
+
+\end{document}
