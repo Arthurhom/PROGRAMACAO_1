@@ -141,6 +141,8 @@ def trofeus(id_jogo, plataforma):
     )
     for t in consulta:
         raridade = t.trophy_rarity.name if t.trophy_rarity else None
+        # A PSN envia a porcentagem como texto ("12.3"). Convertemos para número.
+        taxa = float(t.trophy_earn_rate) if t.trophy_earn_rate not in (None, "") else None
         lista.append({
             "id": t.trophy_id,
             "nome": t.trophy_name,
@@ -151,7 +153,7 @@ def trofeus(id_jogo, plataforma):
             "icone": t.trophy_icon_url,
             "conquistado": bool(t.earned),
             "data": horario_local(t.earned_date_time),
-            "raridade": t.trophy_earn_rate,
+            "raridade": taxa,
             "raridade_nivel": RARIDADES.get(raridade),
         })
 
