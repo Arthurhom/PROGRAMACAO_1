@@ -24,7 +24,7 @@ Aplicação web que consulta a [PokeAPI](https://pokeapi.co/) e lista os 151 pri
 
 **Áreas que venho praticando em projetos pessoais:**
 - Scripts Shell (Linux) e Batch (Windows)
-- Consumo de APIs com JavaScript
+- Consumo de APIs com JavaScript e Flask Python
 - Sistemas web CRUD com MySQL
 - Machine learning e visualização de dados com Python
 
