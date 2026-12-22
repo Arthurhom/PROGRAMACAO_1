@@ -1,4 +1,4 @@
-# Olá, eu sou o Arthur Henrique 👋
+# Olá, meu nome Arthur Henrique Oliveira Melo👨🏽‍💻
 
 Estudante de Ciência da Computação em Belo Horizonte (MG), em busca de **estágio em TI**.
 
