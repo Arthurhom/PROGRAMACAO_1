@@ -1,0 +1,70 @@
+<section class="cartao">
+  <h2>Jogos</h2>
+
+  <div class="filtros">
+    <input type="text" id="busca" placeholder="Buscar jogo...">
+    <select id="filtro-status">
+      <option value="">Todos os status</option>
+      <option value="completo">Completos (100%)</option>
+      <option value="andamento">Em andamento</option>
+      <option value="nao">Não iniciados</option>
+    </select>
+    <select id="filtro-plataforma">
+      <option value="">Todas as plataformas</option>
+      {% for plataforma in plataformas %}
+        <option value="{{ plataforma }}">{{ plataforma }}</option>
+      {% endfor %}
+    </select>
+    <span class="suave" id="contagem">{{ jogos|length }} jogos</span>
+  </div>
+
+  <div class="tabela-rolagem">
+    <table id="tabela-jogos">
+      <thead>
+        <tr>
+          <th>Jogo</th>
+          <th>Plataforma</th>
+          <th>Progresso</th>
+          <th class="num">Troféus</th>
+          <th>Platina</th>
+          <th>Última atividade</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for jogo in jogos %}
+          <tr data-id="{{ jogo.id }}"
+              data-nome="{{ jogo.jogo }}"
+              data-plataforma-api="{{ jogo.plataforma_api }}"
+              data-plataforma="{{ jogo.plataforma }}"
+              data-status="{{ jogo.status }}">
+            <td class="nome-jogo">
+              {% if jogo.icone %}<img class="mini" src="{{ jogo.icone }}" alt="" loading="lazy">{% endif %}
+              {{ jogo.jogo }}
+            </td>
+            <td>{{ jogo.plataforma }}</td>
+            <td>
+              <div class="progresso {{ jogo.status }}">
+                <div class="progresso-cheio" style="width: {{ jogo.progresso }}%"></div>
+                <span>{{ jogo.progresso }}%</span>
+              </div>
+            </td>
+            <td class="num">{{ jogo.conquistados }} / {{ jogo.total }}</td>
+            <td>{{ jogo.platina }}</td>
+            <td>{{ jogo.ultima }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="suave">Clique em um jogo para ver os troféus dele.</p>
+</section>
+
+<section class="cartao">
+  <h2>Exportar troféus</h2>
+  <p class="suave">
+    Gera um arquivo com os troféus de todos os jogos. É lento (cerca de 6 segundos por jogo,
+    por causa do limite da PSN). Acompanhe o andamento na janela preta.
+  </p>
+  <button type="button" class="botao" data-formato="xlsx">Baixar Excel (.xlsx)</button>
+  <button type="button" class="botao" data-formato="csv">Baixar CSV</button>
+</section>

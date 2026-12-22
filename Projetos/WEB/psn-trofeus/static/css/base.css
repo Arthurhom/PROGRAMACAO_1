@@ -1,0 +1,89 @@
+/* Cores e estilos básicos de toda a página */
+
+:root {
+  --fundo: #f3f5f9;
+  --cartao: #ffffff;
+  --texto: #1a2030;
+  --suave: #667085;
+  --borda: #e3e7ee;
+  --destaque: #2f6fed;
+  --verde: #16a34a;
+  --laranja: #f59e0b;
+  --cinza: #94a3b8;
+}
+
+/* Tema escuro, se o computador estiver configurado assim */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #0e1117;
+    --cartao: #171b23;
+    --texto: #e7eaf0;
+    --suave: #9aa4b5;
+    --borda: #262c37;
+    --destaque: #6aa2ff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  background: var(--fundo);
+  color: var(--texto);
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 16px 50px;
+}
+
+h1, h2 {
+  margin: 0;
+}
+
+h2 {
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+}
+
+.cartao {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+}
+
+.suave {
+  color: var(--suave);
+  margin: 0;
+}
+
+.erro {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.botao {
+  display: inline-block;
+  background: var(--destaque);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}

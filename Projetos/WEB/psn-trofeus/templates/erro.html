@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block titulo %}Erro - Meus Troféus PSN{% endblock %}
+
+{% block conteudo %}
+  <div class="cartao">
+    <h1>Não foi possível consultar a PSN</h1>
+    <p class="erro">{{ erro }}</p>
+    <p>Causas mais comuns:</p>
+    <ul>
+      <li>O NPSSO expirou ou foi copiado errado. Apague o arquivo <b>npsso.txt</b> e rode o iniciar.bat de novo.</li>
+      <li>Você não estava logado no playstation.com quando copiou o NPSSO.</li>
+      <li>A PSN está fora do ar ou sem internet.</li>
+    </ul>
+    <p><a class="botao" href="/atualizar">Tentar de novo</a></p>
+  </div>
+{% endblock %}

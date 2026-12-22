@@ -1,0 +1,19 @@
+{# Cada gráfico é uma lista de barras. A largura (%) já vem calculada pelo Python. #}
+{% macro grafico(titulo, barras) %}
+  <div class="cartao">
+    <h2>{{ titulo }}</h2>
+    {% for barra in barras %}
+      <div class="barra">
+        <span class="barra-nome">{{ barra.nome }}</span>
+        <div class="barra-fundo"><div class="barra-cheia" style="width: {{ barra.largura }}%"></div></div>
+        <span class="barra-valor">{{ barra.valor }}</span>
+      </div>
+    {% endfor %}
+  </div>
+{% endmacro %}
+
+<section class="graficos">
+  {{ grafico("Troféus por tipo", grafico_tipos) }}
+  {{ grafico("Situação dos jogos", grafico_situacao) }}
+  {{ grafico("Jogos por plataforma", grafico_plataformas) }}
+</section>

@@ -1,0 +1,15 @@
+<header class="cartao topo">
+  <div class="topo-conta">
+    {% if conta.avatar %}
+      <img class="avatar" src="{{ conta.avatar }}" alt="Avatar">
+    {% endif %}
+    <div>
+      <h1>{{ conta.online_id or "Minha conta PSN" }}</h1>
+      <p class="suave">
+        Account ID: {{ conta.account_id }}
+        {% if conta.plus %} · PlayStation Plus{% endif %}
+      </p>
+    </div>
+  </div>
+  <a class="botao" href="/atualizar">Atualizar dados</a>
+</header>

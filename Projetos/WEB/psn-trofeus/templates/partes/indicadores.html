@@ -1,0 +1,27 @@
+<section class="indicadores">
+  <div class="cartao">
+    <p class="rotulo">Nível</p>
+    <p class="valor">{{ conta.nivel }}</p>
+    <p class="suave">{{ conta.progresso_nivel }}% para o próximo</p>
+  </div>
+  <div class="cartao">
+    <p class="rotulo">Troféus</p>
+    <p class="valor">{{ total_trofeus }}</p>
+  </div>
+  <div class="cartao">
+    <p class="rotulo">Platinas</p>
+    <p class="valor">{{ conta.trofeus.platina }}</p>
+  </div>
+  <div class="cartao">
+    <p class="rotulo">Jogos</p>
+    <p class="valor">{{ resumo.total }}</p>
+  </div>
+  <div class="cartao">
+    <p class="rotulo">Completos</p>
+    <p class="valor">{{ resumo.completos }}</p>
+  </div>
+  <div class="cartao">
+    <p class="rotulo">Progresso médio</p>
+    <p class="valor">{{ resumo.media }}%</p>
+  </div>
+</section>

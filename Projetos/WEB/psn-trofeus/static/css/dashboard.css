@@ -1,0 +1,88 @@
+/* Topo da página, cartões de números e gráficos de barras */
+
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.topo-conta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+}
+
+/* Cartões com os números principais */
+.indicadores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.indicadores .cartao {
+  margin-bottom: 0;
+}
+
+.indicadores p {
+  margin: 0;
+}
+
+.rotulo {
+  color: var(--suave);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.valor {
+  font-size: 1.9rem;
+  font-weight: bold;
+}
+
+/* Gráficos */
+.graficos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+.graficos .cartao {
+  margin-bottom: 0;
+}
+
+.barra {
+  display: grid;
+  grid-template-columns: 110px 1fr 40px;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.barra-fundo {
+  height: 12px;
+  background: var(--borda);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.barra-cheia {
+  height: 100%;
+  background: var(--destaque);
+}
+
+.barra-valor {
+  text-align: right;
+  font-weight: bold;
+}
+
+.graficos + .cartao {
+  margin-top: 14px;
+}

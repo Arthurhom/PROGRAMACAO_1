@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block estilos %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/tabela.css') }}">
+{% endblock %}
+
+{% block conteudo %}
+  {% include "partes/conta.html" %}
+  {% include "partes/indicadores.html" %}
+  {% include "partes/graficos.html" %}
+  {% include "partes/jogos.html" %}
+  {% include "partes/detalhe.html" %}
+{% endblock %}
+
+{% block scripts %}
+  <script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
+{% endblock %}
