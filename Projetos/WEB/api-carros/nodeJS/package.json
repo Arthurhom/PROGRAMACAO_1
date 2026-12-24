@@ -1,0 +1,14 @@
+{
+  "name": "api-carros",
+  "version": "1.0.0",
+  "description": "API de carros clássicos e atuais",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "fotos": "node baixar_fotos.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^5.1.0" }
+}

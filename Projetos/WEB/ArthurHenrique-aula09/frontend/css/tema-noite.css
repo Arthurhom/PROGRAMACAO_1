@@ -1,0 +1,68 @@
+/* ==========================================================================
+   tema-noite.css — o segundo tema do projeto
+
+   Este arquivo tem UMA regra. Ele não conhece o menu, não sabe o que é uma
+   tabela e não desenha nada: só diz quais cores ocupam quais papéis.
+
+   Abra este arquivo e o estilo.css lado a lado: as variáveis são as MESMAS,
+   na mesma ordem. Só os valores mudam.
+
+   Este arquivo NÃO conhece espaço: ele só diz cores. Quando você criar a
+   escala --e-1 a --e-4 no passo 3 de hoje, ela fica só no estilo.css —
+   espaço não é identidade visual, é estrutura, e um tema que mexesse
+   nela estaria redesenhando a página em vez de trocar a cara dela.
+
+   COMO LIGAR
+   Tire o comentário da linha do <link> no index.html (Ctrl + / no VS Code).
+   Ela vem DEPOIS do estilo.css: mesmo seletor (:root), mesma especificidade,
+   ganha o último. É a cascata da aula 04.
+
+   Se você puser o tema ANTES do estilo.css, nada muda — e essa é a pegadinha
+   mais comum deste exercício.
+
+   TRÊS COISAS QUE UM TEMA ESCURO EXIGE, E QUE QUASE TODO MUNDO ERRA
+
+   1. Fundo escuro não é preto puro. #000000 com texto branco cansa a vista;
+      um quase-preto com um pouco de cor mantém a marca presente e é mais
+      confortável de ler.
+
+   2. A superfície é MAIS CLARA que o fundo, não mais escura. No tema claro
+      o cartão avança em direção ao branco; no escuro, em direção ao cinza.
+      Nos dois casos é a superfície que se aproxima de quem olha.
+
+   3. O hover CLAREIA em vez de escurecer, e o texto que fica em cima da cor
+      principal inverte: no tema claro ele é branco, aqui ele é quase preto.
+      É por isso que --sobre-principal existe como variável separada.
+
+   Contraste conferido em webaim.org/resources/contrastchecker:
+     --texto sobre --superficie ............ 13,7:1
+     --principal sobre --superficie ........ 7,3:1
+     --sobre-principal sobre --principal ... 8,2:1
+     --sobre-barra sobre --barra ........... 12,0:1
+     --apoio sobre --superficie ............ 7,2:1
+     --texto-fraco sobre --fundo ........... 8,0:1
+   ========================================================================== */
+:root {
+  /* tipografia — o tema não muda a fonte, só as cores. Se você quiser um
+     tema com outra tipografia, troque também esta linha. */
+  --fonte:      "Poppins", "Segoe UI", Arial, Helvetica, sans-serif;
+
+  /* cores */
+  --principal:        #dfa03f;   /* o dourado só funciona sobre escuro  */
+  --principal-escuro: #f0b95e;   /* no escuro, o hover CLAREIA          */
+  --sobre-principal:  #1b1016;   /* aqui ele é quase preto              */
+
+  --barra:            #120a0e;   /* mais escura que o fundo             */
+  --sobre-barra:      #d8c6d0;
+
+  --apoio:            #ff8a7a;
+  --realce:           #7fd1e8;   /* o contorno do foco, bem visível     */
+  --realce-suave:     #3a2430;
+
+  --fundo:       #1b1016;
+  --superficie:  #2a1a22;        /* mais clara que o fundo, de propósito */
+  --zebra:       #241722;
+  --texto:       #f0e8ec;
+  --texto-fraco: #b7a6b0;
+  --linha:       #4a3540;
+}
