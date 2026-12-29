@@ -18,6 +18,28 @@ Aplicação web que consulta a [PokeAPI](https://pokeapi.co/) e lista os 151 pri
 - Imagem de fundo e ajustes de contraste nos tipos claros
 - Caminhos relativos para os arquivos CSS e JavaScript
 
+### [Troféus PSN](https://github.com/Arthurhom/PROGRAMACAO_1/tree/master/Projetos/WEB/psn-trofeus)
+
+Site que roda localmente para consultar e exportar os troféus de uma conta PlayStation: lista os jogos com progresso, busca e filtros, mostra gráficos e gera arquivos Excel ou CSV.
+
+**Tecnologias:** Python (Flask, pandas, openpyxl), PSNAWP, HTML5, CSS3, JavaScript
+
+### [API de Carros](https://github.com/Arthurhom/PROGRAMACAO_1/tree/master/Projetos/WEB/api-carros)
+
+API de carros implementada em node.js, com dados na memória.
+
+**Tecnologias:** Node.js e core JS
+
+### [Portfólio pessoal](https://github.com/Arthurhom/js-developer-portfolio)
+
+Página de portfólio com os dados carregados de um arquivo JSON. Desenvolvida a partir do [projeto base da DIO](https://github.com/digitalinnovationone/js-developer-portfolio).
+
+**Tecnologias:** HTML5, CSS3, JavaScript
+
+### [StudyTree](https://github.com/ThiHS/studytree)
+
+Projeto em equipe da disciplina de Desenvolvimento Web (Newton Paiva): um site que reúne o progresso acadêmico, trilhas de aprendizado e materiais de apoio.
+
 ## 📚 Estudos
 
 **Graduação:** Bacharelado em Ciência da Computação, Newton Paiva (em andamento, terceiro semestre concluído)
@@ -33,6 +55,7 @@ Aplicação web que consulta a [PokeAPI](https://pokeapi.co/) e lista os 151 pri
 
 | Ano | Curso | Instituição |
 |-----|-------|-------------|
+| 2026 | Formação JavaScript Developer (39 h), certificado `IBJAROHJ` | DIO |
 | 2021 | Inteligência Artificial e Machine Learning (23,5 h) | Udemy |
 | 2021 | Python | SoloLearn |
 | 2020 | Java Básico (24 h) | Fundação Bradesco |
